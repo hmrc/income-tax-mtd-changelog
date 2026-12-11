@@ -18,6 +18,111 @@ Parameters in some Making Tax Digital for Income Tax APIs map to box numbers in 
 
 ---
 
+### 14 December 2026
+
+#### Business Income Source Summary API
+
+Existing version 3.0 updated in Sandbox with the following changes for tax years 2026-27 onwards:
+
+##### Added
+
+Retrieve a Business Income Source Summary (BISS):
+
+- Add new optional fields `loss.adjusted` and `foreignTaxPaid`
+
+#### Business Source Adjustable Summary API
+
+Existing version 7.0 updated in Sandbox with the following changes for tax years 2026-27 onwards:
+
+##### Added
+
+Retrieve a Foreign Property Business Source Adjustable Summary:
+
+- Add new optional fields `adjustedLoss`, `adjustedProfit` and `foreignTaxPaid` at summary, country and property levels within both `adjustableSummaryCalculation` and `adjustedSummaryCalculation`
+
+#### Individual Calculations API
+
+Existing version 9.0 updated in Sandbox with the following changes:
+
+##### Added
+
+**Changes for tax years 2026-27 onwards**
+
+The following endpoints have been created:
+
+- Create or Amend Provisional Figures Information
+- Retrieve Provisional Figures Information
+- Delete Provisional Figures Information
+- Retrieve a Self Assessment Tax Liability Summary
+
+Retrieve a Self Assessment Tax Calculation:
+
+- Add a new optional object `debt` to `calculation.codedOutUnderpayments`
+- Add a new optional field `debtCodedOut` to `calculation.taxCalculation`
+
+**Changes for tax years 2027-28 onwards**
+
+Retrieve a Self Assessment Tax Calculation:
+
+- Add a new optional field `shareOfTaxableProfit` to `calculation.partnerIncome.listOfPartnerIncome[].ukPropertyIncome`
+- Add a new optional object `property` to `calculation.taxCalculation.incomeTax`
+
+##### Changed
+
+**Changes for tax years 2026-27 onwards**
+
+Retrieve a Self Assessment Tax Calculation:
+
+- Reduce the maximum character limit from 5000 to 500 for `messages.customerServiceMessages[].text`
+
+#### Individuals Capital Gains Income API
+
+Existing version 3.0 updated in Sandbox with the following changes for tax years 2026-27 onwards:
+
+##### Added
+
+Add a new optional field `supplementaryInformation` for the following endpoints:
+
+- Create and Amend Other Capital Gains and Disposals
+- Retrieve Other Capital Gains and Disposals
+
+#### Individuals Disclosures API
+
+Existing version 2.0 updated in Sandbox with the following changes for tax years 2026-27 onwards:
+
+##### Added
+
+Add a new optional field `taxAvoidance[].supplementaryInformation` for the following endpoints:
+
+- Create and Amend Disclosures
+- Retrieve Disclosures
+
+#### Self Assessment Accounts API
+
+Existing version 4.0 updated in Sandbox with the following changes:
+
+##### Added
+
+Retrieve ITSA Penalties:
+
+- Add new optional fields `accrualsPaused`, `chargeClassification`, `parentChargeInformalStandover` and `penaltyChargeInformalStandover` to `latePaymentPenalty.details[]`
+- Add new optional objects `timeToPayForPenaltyCharges` and `timeToPayForParentCharges` to `latePaymentPenalty.details[]`
+- Add a new optional field `penaltyChargeInformalStandover` to `lateSubmissionPenalty.summary`
+
+#### Supplementary Information API
+
+New API version 1.0 added in Sandbox with the following changes:
+
+##### Added
+
+The following endpoints have been created for tax years 2026-27 onwards:
+
+- Create or Amend Supplementary Information
+- Retrieve Supplementary Information
+- Delete Supplementary Information
+
+---
+
 ### 9 November 2026
 
 #### Individual Calculations API
