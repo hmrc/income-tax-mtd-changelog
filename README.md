@@ -18,6 +18,54 @@ Parameters in some Making Tax Digital for Income Tax APIs map to box numbers in 
 
 ---
 
+### 11 December 2026
+
+#### Business Source Adjustable Summary API
+
+Existing version 7.0 updated in Sandbox with the following changes for tax years 2025-26 onwards:
+
+##### Changed
+
+Enhance the `STATEFUL` Gov-Test-Scenario to support simulation of the following additional errors:
+
+Submit Self-Employment Accounting Adjustments:
+
+- `RULE_SUMMARY_STATUS_SUPERSEDED`
+- `RULE_SUMMARY_STATUS_INVALID`
+- `RULE_ALREADY_ADJUSTED`
+- `RULE_TRADING_INCOME_ALLOWANCE_CLAIMED`
+- `RULE_OVER_CONSOLIDATED_EXPENSES_THRESHOLD`
+- `RULE_RESULTING_VALUE_NOT_PERMITTED`
+
+Submit UK Property Accounting Adjustments:
+
+- `RULE_SUMMARY_STATUS_SUPERSEDED`
+- `RULE_SUMMARY_STATUS_INVALID`
+- `RULE_ALREADY_ADJUSTED`
+- `RULE_PROPERTY_INCOME_ALLOWANCE_CLAIMED`
+- `RULE_OVER_CONSOLIDATED_EXPENSES_THRESHOLD`
+- `RULE_RESULTING_VALUE_NOT_PERMITTED`
+
+Submit Foreign Property Accounting Adjustments:
+
+- `RULE_SUMMARY_STATUS_SUPERSEDED`
+- `RULE_SUMMARY_STATUS_INVALID`
+- `RULE_ALREADY_ADJUSTED`
+- `RULE_PROPERTY_INCOME_ALLOWANCE_CLAIMED`
+- `RULE_OVER_CONSOLIDATED_EXPENSES_THRESHOLD`
+- `RULE_RESULTING_VALUE_NOT_PERMITTED`
+
+##### Fixed
+
+Fix the `STATEFUL` Gov-Test-Scenario to return the correct `summaryStatus` (`valid`, `invalid` or `superseded`) based on the state of the BSAS for the following endpoints:
+
+- Retrieve a Self-Employment Business Source Adjustable Summary
+- Retrieve a UK Property Business Source Adjustable Summary
+- Retrieve a Foreign Property Business Source Adjustable Summary
+- List Business Source Adjustable Summaries
+
+---
+
 ### 9 November 2026
 
 #### Individual Calculations API
