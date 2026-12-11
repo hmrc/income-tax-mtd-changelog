@@ -18,9 +18,9 @@ Parameters in some Making Tax Digital for Income Tax APIs map to box numbers in 
 
 ---
 
-### 14 December 2026
+### 15 December 2026
 
-#### Individual Capital Gains Income API
+#### Individuals Capital Gains Income API
 
 Existing version 3.0 updated in Production with the following changes:
 
@@ -957,7 +957,7 @@ Create a Test Business:
 
 ### 3 August 2026
 
-#### Individual Capital Gains Income API
+#### Individuals Capital Gains Income API
 
 Existing version 3.0 updated in Sandbox for tax years 2026-27 onwards with the following changes:
 
