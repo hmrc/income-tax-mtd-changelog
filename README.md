@@ -18,6 +18,216 @@ Parameters in some Making Tax Digital for Income Tax APIs map to box numbers in 
 
 ---
 
+### 15 December 2026
+
+#### Individuals Capital Gains Income API
+
+Existing version 3.0 updated in Production with the following changes:
+
+**Changes for tax years 2026-27 onwards**
+
+##### Added
+
+Create and Amend CGT Residential Property Disposals (non-PPD):
+
+- Add a new enum value `INC` to `disposals[].claimOrElectionCodes`
+
+Retrieve CGT Residential Property Disposals (non-PPD):
+
+- Add a new enum value `INC` to `customerAddedDisposals{}.disposals[].{}.claimOrElectionCodes`
+
+Create and Amend Other Capital Gains and Disposals:
+
+- Add a new enum value `INC` to `cryptoassets[].{}.claimOrElectionCodes`
+- Add a new enum value `INC` to `otherGains[].{}.claimOrElectionCodes`
+- Add a new enum value `INC` to `unlistedShares[].claimOrElectionCodes`
+
+Retrieve Other Capital Gains and Disposals:
+
+- Add a new enum value `INC` to `cryptoassets[].{}.claimOrElectionCodes`
+- Add a new enum value `INC` to `otherGains[].{}.claimOrElectionCodes`
+- Add a new enum value `INC` to `unlistedShares[].claimOrElectionCodes`
+
+##### Removed
+
+Create and Amend Other Capital Gains and Disposals:
+
+- Remove optional `nonStandardGains` object from the request body
+
+Retrieve Other Capital Gains and Disposals:
+
+- Remove optional `nonStandardGains` object from the response body
+
+##### Changed
+
+Create and Amend Other Capital Gains and Disposals:
+
+- Update `adjustments.adjustmentAmount` to allow negative values
+
+Retrieve Other Capital Gains and Disposals:
+
+- Update `adjustments.adjustmentAmount` to allow negative values
+
+**Changes for tax year 2025-26**
+
+##### Changed
+
+Create and Amend Other Capital Gains and Disposals:
+
+- Update `adjustments.adjustmentAmount` to allow negative values
+
+Retrieve Other Capital Gains and Disposals:
+
+- Update `adjustments.adjustmentAmount` to allow negative values
+
+#### Self Assessment Accounts API
+
+Existing version 4.0 updated in Production with the following changes:
+
+##### Added
+
+Retrieve History of a Self Assessment Charge by Charge Reference:
+
+- Add a new optional field `chargeClassification` to `chargeHistoryDetails`
+
+Retrieve History of a Self Assessment Charge by Transaction ID:
+
+- Add a new optional field `chargeClassification` to `chargeHistoryDetails`
+
+Retrieve History of a Self Assessment Charge:
+
+- Add a new optional field `chargeClassification` to `chargeHistoryDetails`
+
+#### Individual Calculations API
+
+New API version 9.0 added in Production with the following changes:
+
+**Change for tax years 2025-26 onwards**
+
+##### Added
+
+Retrieve a Self Assessment Tax Calculation:
+
+- Add new enum value `enquiry-amendment` to `metadata.calculationReason`
+
+**Changes for tax years 2026-27 onwards**
+
+##### Added
+
+Retrieve a Self Assessment Tax Calculation:
+
+- Add a new optional array `customerServiceMessages` to `messages`
+- Add new optional fields `taxRefundedOrSetOff` and `totalTaxAndNicsDue` to `calculation.taxCalculation`
+- Add new optional fields `taxRefundedOrSetOffAmount`, `totalTaxAndNicsDue`, `taxNicsDueThisPeriod` and `totalTaxAndNicsDueThisPeriod` to `calculation.previousCalculation`
+- Add new optional fields `taxRefundedOrSetOffAmount` and `totalTaxAndNicsAmount` to `calculation.endOfYearEstimate`
+- Add a new optional field `taxTakenOffOtherIncome` to `calculation.taxDeductedAtSource`
+- Add new optional objects `additionalIncome` and `benefitFromPreOwnedAssets` to `calculation.otherIncome`
+- Add new enum values `auto-correction`, `manual-correction`, `marriage-allowance`, `class2-national-insurance`, `devolved-residency` and `customer-rejection-of-a-correction` to `metadata.calculationReason`
+
+#### Individuals Tax Liability Adjustments API
+
+Existing version 1.0 updated in Production with the following changes for tax years 2026-27 onwards:
+
+##### Added
+
+Retrieve Tax Liability Adjustments:
+
+- Add a new optional object `taxRefundedOrSetOff`
+
+Create or Amend Tax Liability Adjustments:
+
+- Add a new optional object `taxRefundedOrSetOff`
+
+#### Self Employment Business API
+
+Existing version 5.0 updated in Production with the following changes for tax years 2026-27 onwards:
+
+##### Added
+
+Retrieve a Self-Employment Annual Submission:
+
+- Add a new optional field `firstYearAllowanceOnPlantAndMachinery` to `allowances`
+
+Create and Amend Self-Employment Annual Submission:
+
+- Add a new optional field `firstYearAllowanceOnPlantAndMachinery` to `allowances`
+
+#### Property Business API
+
+Existing version 6.0 updated in Production with the following changes for tax years 2026-27 onwards:
+
+##### Added
+
+Retrieve a UK Property Business Annual Submission:
+
+- Add a new optional field `firstYearAllowanceOnPlantAndMachinery` to `ukProperty.allowances`
+
+Create and Amend a UK Property Business Annual Submission:
+
+- Add a new optional field `firstYearAllowanceOnPlantAndMachinery` to `ukProperty.allowances`
+
+#### Business Source Adjustable Summary (BSAS) API
+
+Existing version 7.0 updated in Production with the following changes for tax years 2026-27 onwards:
+
+##### Added
+
+Retrieve a UK Property Business Source Adjustable Summary:
+
+- Add a new optional field `firstYearAllowanceOnPlantAndMachinery` to `adjustableSummaryCalculation.deductions`
+- Add a new optional field `firstYearAllowanceOnPlantAndMachinery` to `adjustedSummaryCalculation.deductions`
+
+Retrieve a Self-Employment Business Source Adjustable Summary:
+
+- Add a new optional field `firstYearAllowanceOnPlantAndMachinery` to `adjustableSummaryCalculation.deductions`
+- Add a new optional field `firstYearAllowanceOnPlantAndMachinery` to `adjustedSummaryCalculation.deductions`
+
+#### Individuals Other Income API
+
+New API version 3.0 added in Production with the following changes for tax years 2026-27 onwards:
+
+##### Added
+
+Retrieve Other Income:
+
+- Add a new optional array `benefitFromPreOwnedAssets` to `otherIncome`
+- Add a new optional object `additionalIncome` to `otherIncome`
+
+Create and Amend Other Income:
+
+- Add a new optional array `benefitFromPreOwnedAssets` to `otherIncome`
+- Add a new optional object `additionalIncome` to `otherIncome`
+- Add new errors `FORMAT_TYPE_OF_ASSET`, `RULE_TAX_DEDUCTED_EXCEEDS_AMOUNT_BEFORE_TAX` and `RULE_INCORRECT_BUSINESS_CEASED_DATE`
+
+##### Changed
+
+Create and Amend Other Income:
+
+- Change success code from `200` to `204`
+- Restrict the minimum supported tax year to `2025-26`
+
+Delete Other Income:
+
+- Restrict the minimum supported tax year to `2025-26`
+
+##### Removed
+
+Retrieve Other Income:
+
+- Remove the optional array `businessReceipts`
+- Remove error `RULE_REQUEST_CANNOT_BE_FULFILLED`
+
+Create and Amend Other Income:
+
+- Remove the optional array `businessReceipts`
+- Remove errors `RULE_DATE_RANGE_INVALID` and `RULE_REQUEST_CANNOT_BE_FULFILLED`
+
+Delete Other Income:
+
+- Remove error `RULE_REQUEST_CANNOT_BE_FULFILLED`
+
+---
+
 ### 9 November 2026
 
 #### Individual Calculations API
@@ -747,7 +957,7 @@ Create a Test Business:
 
 ### 3 August 2026
 
-#### Individual Capital Gains Income API
+#### Individuals Capital Gains Income API
 
 Existing version 3.0 updated in Sandbox for tax years 2026-27 onwards with the following changes:
 
