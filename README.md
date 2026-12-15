@@ -98,6 +98,10 @@ Retrieve History of a Self Assessment Charge:
 
 - Add a new optional field `chargeClassification` to `chargeHistoryDetails`
 
+Retrieve Self Assessment Balance and Transactions:
+
+- Add a new optional field `chargeClassification` to `documentDetails`
+
 #### Individual Calculations API
 
 New API version 9.0 added in Production with the following changes:
