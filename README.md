@@ -18,6 +18,16 @@ Parameters in some Making Tax Digital for Income Tax APIs map to box numbers in 
 
 ---
 
+### 23 December 2026
+
+#### Deprecation of API versions
+
+The below API versions are deprecated in Sandbox and Production and will no longer accept new subscriptions. Existing subscriptions will continue to work.
+
+- Individual Calculations API v8.0
+
+---
+
 ### 15 December 2026
 
 #### Individuals Capital Gains Income API
