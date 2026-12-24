@@ -19,14 +19,12 @@ Parameters in some Making Tax Digital for Income Tax APIs map to box numbers in 
 ---
 ### 24 December 2026
 
-#### Individuals Capital Gains Income API
+#### Retirement of API versions
 
-Version 2.0 of this API, which had previously been deprecated, has now been retired and is no longer available in Sandbox or Production.
+The below API versions, which had previously been deprecated, have now been retired and are no longer available in Sandbox or Production.
 
-#### Individuals Reliefs API
-
-Version 2.0 of this API, which had previously been deprecated, has now been retired and is no longer available in Sandbox or Production.
-
+- Individuals Capital Gains Income API v2.0
+- Individuals Reliefs API v2.0
 ---
 
 ### 23 December 2026
