@@ -17,7 +17,7 @@ Parameters in some Making Tax Digital for Income Tax APIs map to box numbers in 
 **Note:** The date shown is the date that the change was released to Sandbox or Production.
 
 ---
-### 24 December 2026
+### 29 December 2026
 
 #### Retirement of API versions
 
