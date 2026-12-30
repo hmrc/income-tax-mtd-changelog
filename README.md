@@ -17,6 +17,20 @@ Parameters in some Making Tax Digital for Income Tax APIs map to box numbers in 
 **Note:** The date shown is the date that the change was released to Sandbox or Production.
 
 ---
+### TBC
+
+#### Self Assessment Test Support API
+
+Existing version 1.0 updated in Sandbox with the following changes:
+
+##### Added
+
+The following endpoint has been created for tax years 2026-27 onwards:
+
+- Create or Amend Test Coding Out Underpayments and Debt Amounts
+
+---
+
 ### 29 December 2026
 
 #### Retirement of API versions
